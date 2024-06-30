@@ -1,3 +1,4 @@
+
 ## Introduction
 Polyominoes are plane geometric figures formed by joining one or more equal squares edge to edge. They are a type of polyform, a geometric figure formed by joining together identical basic shapes. Polyominoes have a rich mathematical structure and numerous applications in tiling puzzles, recreational mathematics, and even computer science.
 
@@ -33,6 +34,9 @@ A tromino is made up of three squares. There are two distinct types of trominoes
 - **L-shaped tromino:** Three squares forming an "L" shape.
 
 ### Tetromino
+
+![image](https://github.com/Viet281101/PolyominosTiling/assets/77735678/dd6f7341-1b9a-4277-a3c6-9fc52f65a2a2)
+
 Tetrominoes are made up of four squares. The five free tetrominoes include:
 - **I-tetromino:** A straight line of four squares.
 - **O-tetromino:** A 2x2 block of four squares.
@@ -41,6 +45,9 @@ Tetrominoes are made up of four squares. The five free tetrominoes include:
 - **Z-tetromino:** Another zigzag shape, mirrored from the S-tetromino.
 
 ### Pentomino
+
+![Screenshot from 2024-06-14 14-38-51](https://github.com/Viet281101/PolyominosTiling/assets/77735678/b71fad50-a974-451a-b346-bd43a4a4b2cb)
+
 Pentominoes consist of five squares. There are 12 distinct free pentominoes, each resembling a different letter or shape, such as:
 - **F, I, L, P, T, U, V, W, X, Y, Z, and N.**
 
